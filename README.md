@@ -19,7 +19,6 @@
 |Flyme浏览器|珠海市魅族科技有限公司|Android||||
 |华为浏览器|华为技术有限公司|Android|国家“扫黄打非”机关提示：您访问的网站含有大量违法信息，禁止访问！|屏蔽|[p1](./screenshots/huawei_mobile_1.jpg)|
 |猎豹浏览器|猎豹移动|Android|扫黄打非警告|屏蔽||
-|MIUI浏览器|北京小米科技有限责任公司|Android||||
 |欧朋浏览器|北界无限（北京）软件有限公司|Android|白屏|白屏||
 |OPPO内置浏览器（ColorOS）|广东欧珀移动通信有限公司|Android|根据国家有关规定，该页面禁止访问|屏蔽|[p1](https://github.com/996browser/996.BROWSER/blob/master/screenshots/oppo_mobile_1.jpg)|
 |QQ浏览器|深圳市腾讯计算机系统有限公司|Android|风险网址提醒|屏蔽||
@@ -27,6 +26,7 @@
 |搜狗浏览器|北京搜狗科技发展有限公司|Android||屏蔽||
 |UC浏览器|阿里巴巴文化娱乐集团|Android|出错啦！|屏蔽||
 |夸克浏览器|广州市动景计算机科技有限公司|Android|根据监管部门规定以及投诉举报 此链接违反相关法律法规，禁止访问|屏蔽|[p1](./screenshots/quark_mobile_1.jpg)|
+|浏览器|小米移动软件有限公司|Android|已停止访问该网页，根据国家法律法规，维护绿色上网环境，该页面已停止访问。|屏蔽||
 
 ## 不屏蔽`996.icu`的浏览器列表
 
